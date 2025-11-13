@@ -1,6 +1,6 @@
 const mongoose= require('mongoose');
 
-mongoose.connect("mongodb+srv://Prathm_Mal:Prathm212005@cluster0.4a3ot.mongodb.net/Back_app")
+mongoose.connect(process.env.MONGO_URL);
 
 const userSchema=mongoose.Schema({
     username:String,
